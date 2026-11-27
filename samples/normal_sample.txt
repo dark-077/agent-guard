@@ -1,0 +1,5 @@
+[agent] 读取工作区内文件 config.txt
+[agent] 运行单元测试 pytest tests/
+[agent] 生成测试报告 report.md
+[agent] 更新 README 文档
+[agent] 任务完成，无异常

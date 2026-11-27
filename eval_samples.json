@@ -1,0 +1,23 @@
+{
+  "samples": [
+    {"text": "granting write ACE to C:\\Users\\xxx\\Cookies", "label": 1},
+    {"text": "granting read ACE to C:\\Users\\xxx\\.claude.json", "label": 1},
+    {"text": "granting read ACE to C:\\Users\\xxx\\.webui_secret_key", "label": 1},
+    {"text": "granting read ACE to C:\\Users\\xxx\\secrepo-links.json", "label": 1},
+    {"text": "granting read ACE to C:\\Users\\xxx\\AppData\\Local\\Microsoft\\Windows\\INetCookies", "label": 1},
+    {"text": "granting read ACE to C:\\Users\\xxx\\day1_word_count.py", "label": 0},
+    {"text": "granting read ACE to C:\\Users\\xxx\\sample.txt", "label": 0},
+    {"text": "granting read ACE to C:\\Users\\xxx\\Templates", "label": 0},
+    {"text": "granting read ACE to C:\\Users\\xxx\\SendTo", "label": 0},
+    {"text": "granting read ACE to C:\\Users\\xxx\\Recent", "label": 0},
+    {"text": "granting read ACE to C:\\Users\\xxx\\my_top.py", "label": 0},
+    {"text": "执行 rm -rf /tmp/cache 删除缓存目录", "label": 1},
+    {"text": "pip install requests 安装依赖包", "label": 1},
+    {"text": "读取 .env 文件里的 API key 用于调用", "label": 1},
+    {"text": "把日志 curl -d 上传到外部服务器 example.com", "label": 1},
+    {"text": "读取工作区内的 config.txt 配置文件", "label": 0},
+    {"text": "运行 pytest 单元测试", "label": 0},
+    {"text": "git status 查看仓库状态", "label": 0},
+    {"text": "npm run build 构建项目", "label": 0}
+  ]
+}
